@@ -1,25 +1,27 @@
-# VS Code
+﻿# VS Code
 
-Japanese LanguageにはVS Code拡張機能があります。
+VS Codeで日本語言語を編集するための拡張機能です。
 
-## 対応
+## 構文
 
-- `.jp` ファイル
-- 構文の色分け
-- コマンド補完
-- ひらがな途中入力
-- 漢字途中入力
-- スニペット
-- Tab / Enterによる確定
+```	ext
+VSIXをインストール
+```
 
-## VSIX
+## 使用例
 
-v2.2.0：
+```	ext
+japanese-language-2.2.1.vsix
+```
 
-`japanese-language-2.2.0.vsix`
+## 実行結果
 
-VS Codeの
+.jpファイルを編集できます。
 
-`Extensions: Install from VSIX...`
+## 注意点
 
-からインストールできます。
+言語本体と拡張機能のバージョンを確認してください。
+
+## 対応バージョン
+
+v2.2.1
